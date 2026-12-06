@@ -84,7 +84,7 @@ A condensed list of places, routes, and food worth your time across Peninsular M
 - **Cendol**: Shaved ice dessert with coconut milk, palm sugar, and green jelly noodles.
   - *Not my personal favorite, but it's a Penang staple worth trying once.*
 - [**Kek Lok Si Temple**](https://maps.google.com/?q=Kek+Lok+Si+Temple+Penang): Massive hillside Buddhist temple complex outside the old town.
-- [Blue mansion](https://en.wikipedia.org/wiki/Cheong_Fatt_Tze_Mansion): An eclectic mansion with Chinese architecture style. There's a scene from "Crazy Roch Asian" shot here.
+- [**Blue mansion**](https://en.wikipedia.org/wiki/Cheong_Fatt_Tze_Mansion): An eclectic mansion with Chinese architecture style. There's a scene from "Crazy Roch Asian" shot here.
 - [**Batu Ferringhi**](https://maps.google.com/?q=Batu+Ferringhi+Penang): Penang's main stretch of beach on the north coast.
 - [**Penang National Park**](https://maps.google.com/?q=Penang+National+Park): Great option for jungle hiking trails.
 
